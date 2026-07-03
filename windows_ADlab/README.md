@@ -29,7 +29,6 @@ Skills Demonstrated:
   - Basic help desk and junior system administration workflows
 
 Troubleshooting Performed:
-  - Domain Controller blocked access to its own SMB share
   - Group membership did not immediately appear until re-login
   - Group Policy shortcut required user policy troubleshooting
 
