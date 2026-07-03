@@ -1,17 +1,25 @@
-Import-Csv C:\ADlab\users.csv | ForEach-Object {
-    $username = $_.Username
+$DefaultPassword = ConvertTo-SecureString "P@ssw0rd123!" -AsPlainText -Force
+$DomainDN = (Get-ADDomain).DistinguishedName
+$DomainDNS = (Get-ADDomain).DNSRoot
 
-    if (Get-ADUser -Filter "SamAccountName -eq '$username'" -ErrorAction SilentlyContinue) {
+Import-Csv C:\ADLab\users.csv | ForEach-Object {
+    $Username = $_.Username
+    $OU = "OU=$($_.Department),OU=Users,OU=Company,$DomainDN"
+
+    if (Get-ADUser -Filter "SamAccountName -eq '$Username'" -ErrorAction SilentlyContinue) {
     }
+    
     else {
         New-ADUser `
             -Name "$($_.FirstName) $($_.LastName)" `
             -GivenName $_.FirstName `
             -Surname $_.LastName `
-            -SamAccountName $username `
-            -UserPrincipalName "$username@yourdomain.local" `
-            -Path "OU=Users,DC=yourdomain,DC=local" `
-            -AccountPassword (ConvertTo-SecureString "Password123!" -AsPlainText -Force) `
-            -Enabled $true
+            -SamAccountName $Username `
+            -UserPrincipalName "$Username@$DomainDNS" `
+            -Department $_.Department `
+            -Path $OU `
+            -AccountPassword $DefaultPassword `
+            -Enabled $true `
+            -ChangePasswordAtLogon $true
     }
 }
