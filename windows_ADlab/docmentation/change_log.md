@@ -1,23 +1,41 @@
-| Date | Change Type | Object/User | Change Made | Reason |
--------------------------------------------------------------
-| 2026-03-08 | OU Creation | Company OU | Created department-based OU structure for Users, Computers, Groups, and Disabled Users | Simulate enterprise AD organization |
+This change log documents major configuration changes completed in the Enterprise Active Directory Lab. It tracks changes related to Active Directory structure, user onboarding, group membership, Group Policy, shared folder access, password policies, account lockout settings, troubleshooting, and offboarding.
 
-| 2026-03-08 | OU Creation | Company > Users | Created HR, IT, Finance, Sales, and Operations OUs | Organize users by department |
+The purpose of this document is to show what was changed, why it was changed, and how the change was verified.
 
-| 2026-03-08 | Group Creation | Department Groups | Created HR_Users, IT_Users, Finance_Users, Sales_Users, and Operations_Users | Manage access by department |
 
-| 2026-06-08 | Bulk User Creation | Multiple Users | Created users from CSV using PowerShell | Simulate bulk onboarding workflow |
+07/04/2026:
+| Created Company OU structure | Organized users, computers, groups, and disabled users like a real company | Confirmed OUs appeared in Active Directory Users and Computers |
 
-| 2026-06-08 | Group Membership | Department Users | Added users to department security groups based on CSV department field | Apply role-based access control |
+07/04/2026:
+| Created department OUs for HR, IT, Finance, Sales, and Operations | Organized users by department | Confirmed department OUs appeared under Company > Users |
 
-| 2026-06-08 | File Share Creation | C:\CompanyShares | Created department folders for HR, IT, Finance, Sales, and Operations | Simulate department shared drives |
+07/04/2026:
+| Created department security groups | Used groups to control access to department resources | Ran `Get-ADGroupMember IT_Users` |
 
-| 2026-06-08 | Permissions | Department Shares | Applied NTFS permissions using department security groups | Restrict access by department |
+07/05/2026:
+| Created users with PowerShell and CSV file | Simulated bulk user onboarding | Confirmed users appeared in Active Directory |
 
-| 2026-06-08 | Group Policy | Department Drive Maps | Created GPO to map department drives using item-level targeting | Automatically assign correct shared drive |
+07/05/2026:
+| Added users to department groups | Gave users correct department access | Checked group membership in AD and with PowerShell |
 
-| 2026-06-08 | Password Policy | Default Domain Policy | Configured password complexity, minimum length, history, and max age | Improve domain account security |
+07/07/2026:
+| Created department shared folders | Simulated company file shares | Confirmed shares were available on the network |
 
-| 2026-06-08 | Account Lockout Policy | Default Domain Policy | Configured lockout threshold, duration, and reset counter | Simulate real help desk lockout troubleshooting |
+07/07/2026:
+| Applied NTFS permissions to shared folders | Restricted access by department | Tested access with domain users |
 
-| 2026-07-08 | Offboarding | Test Users | Disabled accounts, reset passwords, removed groups, and moved users to Disabled Users OU | Simulate employee offboarding |
+07/09/2026:
+| Created mapped drive Group Policy | Automatically mapped department drives for users | Ran `gpresult /r` and `net use` |
+
+07/09/2026:
+| Configured domain password policy | Enforced stronger password requirements | Ran `net accounts` |
+
+07/09/2026:
+| Configured account lockout policy | Simulated real help desk account lockout troubleshooting | Ran `net accounts` |
+
+07/10/2026:
+| Tested end-to-end user onboarding | Verified a user could log in and access correct resources | Used `whoami`, `whoami /groups`, `gpresult /r`, and `net use` |
+
+07/10/2026:
+| Created bulk offboarding script | Simulated disabling former employee accounts | Confirmed accounts were disabled and moved to Disabled Users OU |
+
