@@ -54,16 +54,16 @@ Result
 
 The user successfully logged into the Windows 11 client using a domain account.
 
-Expected Result
+Expected Result:
 
-The user should be able to log into the domain-joined Windows 11 client.
+  The user should be able to log into the domain-joined Windows 11 client.
 
 Verification Command
-whoami
-Expected Output Example
-corp\acarter
+  whoami
+  Expected Output Example
+  corp\acarter
 
-Replace corp with your actual domain name.
+
 
 Evidence
 
