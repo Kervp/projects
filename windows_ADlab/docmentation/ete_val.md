@@ -13,16 +13,21 @@ A new employee was onboarded into the IT department using the Active Directory l
 **Expected Mapped Drive:** I:
 
 ============================================================================================
-Validation Steps:
-1. Active Directory Account Verification
+3. Domain Login Verification
 
-The user account was created in Active Directory and placed in the correct department OU.
+The user successfully logged into the Windows 11 client using a domain account.
 
 Expected Result:
-  The user account appears under the IT department OU.
+
+  The user should be able to log into the domain-joined Windows 11 client.
+
+Verification Command:
+  whoami
+  Expected Output Example
+  corp\acarter
 
 Evidence:
-
+![screenshot](screenshots/indomain)
 
 ============================================================================================
 
@@ -42,20 +47,7 @@ Evidence:
 
 ============================================================================================
 
-3. Domain Login Verification
 
-The user successfully logged into the Windows 11 client using a domain account.
-
-Expected Result:
-
-  The user should be able to log into the domain-joined Windows 11 client.
-
-Verification Command:
-  whoami
-  Expected Output Example
-  corp\acarter
-
-Evidence:
 
 ============================================================================================
 
