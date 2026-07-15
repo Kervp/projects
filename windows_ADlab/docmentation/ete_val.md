@@ -45,7 +45,9 @@ Verification Command:
 Evidence:
 
 ![screenshot](../screenshots/password.png)
-  
+
+============================================================================================
+
 2. Security Group Membership Verification
 
 The user was added to the correct department security group.
@@ -77,8 +79,7 @@ Verification Command:
 
 Evidence:
 
-![screenshot](../screenshots/indomain.png)
-
+![screenshot](../screenshots/policy.png)
 ============================================================================================
 
 4. Mapped Drive Verification
@@ -111,7 +112,7 @@ Verification Command:
 
 Evidence:
 
-![screenshot](../screenshots/indomain.png)
+![screenshot](../screenshots/accessfile.png)
 
 ============================================================================================
 
@@ -128,6 +129,6 @@ dir \\DC01\Finance
 
 Evidence:
 
-![screenshot](../screenshots/indomain.png)
+![screenshot](../screenshots/denyaccess.png)
 
 ============================================================================================
