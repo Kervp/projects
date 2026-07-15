@@ -13,7 +13,7 @@ A new employee was onboarded into the IT department using the Active Directory l
 **Expected Mapped Drive:** I:
 
 ============================================================================================
-3. Domain Login Verification
+1. Domain Login Verification
 
 The user successfully logged into the Windows 11 client using a domain account.
 
@@ -27,10 +27,25 @@ Verification Command:
   corp\acarter
 
 Evidence:
-![screenshot](screenshots/indomain.png)
+
+![screenshot](../screenshots/indomain.png)
 
 ============================================================================================
 
+3. Password Policy Applied
+
+The Password Policy is applied to this user
+
+Expected Result:
+  The domain's password policy details effect this user.
+
+Verification Command:
+  net accounts
+
+Evidence:
+
+![screenshot](../screenshots/password.png)
+  
 2. Security Group Membership Verification
 
 The user was added to the correct department security group.
@@ -44,14 +59,12 @@ Verification Command:
 
 Evidence:
 
+![screenshot](../screenshots/insecgroup.png)
 
 ============================================================================================
 
 
-
-============================================================================================
-
-4. Group Policy Verification
+3. Group Policy Verification
 
 Group Policy was applied to the user after logging into the domain-joined Windows 11 client.
 
@@ -64,10 +77,11 @@ Verification Command:
 
 Evidence:
 
+![screenshot](../screenshots/indomain.png)
 
 ============================================================================================
 
-5. Mapped Drive Verification
+4. Mapped Drive Verification
 
 The correct department drive was automatically mapped through Group Policy.
 
@@ -80,9 +94,10 @@ Verification Command:
 
 Evidence:
 
+![screenshot](../screenshots/drivemap.png)
 ============================================================================================
 
-6. Authorized Share Access Test
+5. Authorized Share Access Test
 
 The user was able to access the IT department shared folder.
 
@@ -96,9 +111,11 @@ Verification Command:
 
 Evidence:
 
+![screenshot](../screenshots/indomain.png)
+
 ============================================================================================
 
-7. Unauthorized Share Access Test
+6. Unauthorized Share Access Test
 
 The user attempted to access another department’s shared folder.
 
@@ -110,5 +127,7 @@ Verification Command:
 dir \\DC01\Finance
 
 Evidence:
+
+![screenshot](../screenshots/indomain.png)
 
 ============================================================================================
