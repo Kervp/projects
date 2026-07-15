@@ -27,7 +27,7 @@ Verification Command:
   corp\acarter
 
 Evidence:
-![screenshot](screenshots/indomain)
+![screenshot](screenshots/indomain.png)
 
 ============================================================================================
 
