@@ -4,7 +4,7 @@ The purpose of this document is to show what was changed, why it was changed, an
 
 
 07/04/2026:
-| Created Company OU structure | Organized users, computers, groups, and disabled users like a real company | Confirmed OUs appeared in Active Directory Users and Computers |
+Created Company OU structure. Organized users, computers, groups, and disabled users, and confirmed OUs appeared in Active Directory Users and Computers 
 
 07/04/2026:
 | Created department OUs for HR, IT, Finance, Sales, and Operations | Organized users by department | Confirmed department OUs appeared under Company > Users |
