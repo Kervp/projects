@@ -18,13 +18,13 @@ A new employee was onboarded into the IT department using the Active Directory l
 The user successfully logged into the Windows 11 client using a domain account.
 
 Expected Result:
-
-  The user should be able to log into the domain-joined Windows 11 client.
+  
+    The user should be able to log into the domain-joined Windows 11 client.
 
 Verification Command:
-  whoami
-  Expected Output Example
-  corp\acarter
+  
+    whoami
+  
 
 Evidence:
 
@@ -37,10 +37,12 @@ Evidence:
 The Password Policy is applied to this user
 
 Expected Result:
-  The domain's password policy details effect this user.
+  
+    The domain's password policy details effect this user.
 
 Verification Command:
-  net accounts
+   
+    net accounts
 
 Evidence:
 
@@ -53,6 +55,7 @@ Evidence:
 The user was added to the correct department security group.
 
 Expected Result:
+  
   The user should be a member of the IT_Users security group.
 
 Verification Command:
@@ -71,11 +74,12 @@ Evidence:
 Group Policy was applied to the user after logging into the domain-joined Windows 11 client.
 
 Expected Result:
-
-  The department drive mapping GPO should appear in the applied Group Policy results.
+  
+    The department drive mapping GPO should appear in the applied Group Policy results.
 
 Verification Command:
-  gpresult /r
+  
+    gpresult /r
 
 Evidence:
 
@@ -87,11 +91,12 @@ Evidence:
 The correct department drive was automatically mapped through Group Policy.
 
 Expected Result :
-
-  The IT department user should receive the I: drive mapped to the IT department share.
+  
+    The IT department user should receive the I: drive mapped to the IT department share.
 
 Verification Command:
-  net use
+  
+    net use
 
 Evidence:
 
@@ -103,11 +108,12 @@ Evidence:
 The user was able to access the IT department shared folder.
 
 Expected Result:
-
-  The user should be able to open and view the contents of the IT department share because they are a member of the IT_Users security group.
+  
+    The user should be able to open and view the contents of the IT department share because they are a member of the IT_Users security group.
 
 Verification Command:
-  dir I: or dir: \\DC01\IT
+  
+    ddir: \\DC01\IT
 
 
 Evidence:
@@ -121,11 +127,12 @@ Evidence:
 The user attempted to access another department’s shared folder.
 
 Expected Result:
-
-  The user should be denied access to the Finance department share because they are not a member of the Finance_Users security group.
+     
+      The user should be denied access to the Finance department share because they are not a member of the Finance_Users security group.
 
 Verification Command:
-dir \\DC01\Finance
+  
+      dir \\DC01\Finance
 
 Evidence:
 
