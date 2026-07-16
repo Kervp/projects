@@ -1,51 +1,49 @@
-This project documents a Windows 11 deployment lab built in Hyper-V. The lab was used to practice Active Directory administration, Group Policy, domain user management, network file sharing, mapped drives, and help desk troubleshooting.
+# Enterprise Active Directory Lab
 
- Lab Environment
-  - Hyper-V virtualization
-  - Windows Server domain controller
-  - Windows 11 domain-joined clients
-  - Active Directory Domain Services
-  - Group Policy Management
-  - Network shared folder
-  - Domain user and security group management
+This project is a hands-on Windows Server and Active Directory lab that simulates a small business IT environment. The lab includes user onboarding, bulk user creation, department security groups, shared folders, mapped drives, password policy, account lockout policy, offboarding, and troubleshooting documentation.
 
- Tasks Completed:
-  - Logged into the domain controller
-  - Created domain users in Active Directory
-  - Created Organizational Units for users, computers, and groups
-  - Deployed a desktop shortcut using Group Policy Preferences
-  - Configured share and NTFS permissions
-  - Created a security group for shared folder access
-  - Mapped a shared drive using Group Policy
-  - Configured domain password policy
-  - Practiced password reset and account unlock workflows
+The goal of this project is to demonstrate practical IT support and system administration skills used in help desk, desktop support, and entry-level system administrator roles.
 
-Skills Demonstrated:
-  - Active Directory administration
-  - Group Policy configuration
-  - File sharing and permissions
-  - Password reset troubleshooting
-  - Domain authentication troubleshooting
-  - Basic help desk and junior system administration workflows
+---
 
-Troubleshooting Performed:
-  - Group membership did not immediately appear until re-login
-  - Group Policy shortcut required user policy troubleshooting
+## Lab Environment
 
-Outcome:
-  The lab successfully demonstrated a small enterprise-style Windows domain environment where domain users could sign into a Windows 11 client, receive Group Policy settings, access a mapped network drive, and be managed through Active Directory.
+Host Machine - Windows 11 Pro 
+Virtualization - Hyper-V 
+Domain Controller - Windows Server 
+Client Machine - Windows 11 domain-joined VM 
+Directory Service - Active Directory Domain Services 
+Policy Management - Group Policy Management 
+File Sharing - SMB shared folders 
+Automation - PowerShell 
 
-Screenshots:
 
-This is the creation of the group named "KervShareRead":
-  ![group](screenshots/group.png)
+## Project Goals
 
-This shows the mapped drive,"Kerv Share", being created in the Domains Group policy named "Desktop Policy":
-  ![mapped drive](screenshots/mapped.png)
+The main goals of this lab were to:
 
-This demonstrates the creation of a shortcut that opens a file directly on the test users desktop:
-  ![shortcut](screenshots/shortcut.png)
+- Build a Windows domain environment
+- Create and organize Active Directory users, groups, and OUs
+- Simulate employee onboarding and offboarding
+- Automate user creation with PowerShell and CSV files
+- Configure department-based access control
+- Deploy mapped drives with Group Policy
+- Configure domain password and account lockout policies
+- Validate user access from a Windows 11 client
+- Document troubleshooting steps and configuration changes
 
-This shows a successful password reset for one of the test users:
-  ![password reset](screenshots/pass.png)
 
+---
+
+Department Security Groups
+
+Department-based security groups were created to manage access to shared resources.
+
+Department	Security Group
+HR	HR_Users
+IT	IT_Users
+Finance	Finance_Users
+Sales	Sales_Users
+Operations	Operations_Users
+
+These groups were used to control access to department folders and mapped drives.
