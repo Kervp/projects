@@ -1,3 +1,5 @@
+**Change Log**
+
 This change log documents major configuration changes completed in the Enterprise Active Directory Lab. It tracks changes related to Active Directory structure, user onboarding, group membership, Group Policy, shared folder access, password policies, account lockout settings, troubleshooting, and offboarding.
 
 The purpose of this document is to show what was changed, why it was changed, and how the change was verified.
