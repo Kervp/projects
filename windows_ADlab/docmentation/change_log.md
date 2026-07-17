@@ -4,38 +4,38 @@ The purpose of this document is to show what was changed, why it was changed, an
 
 
 07/04/2026:
-Created Company OU structure. Organized users, computers, groups, and disabled users, and confirmed OUs appeared in Active Directory Users and Computers 
+Created Company OU structure and organized users, computers, groups, and disabled users. Confirmed OUs appeared in Active Directory Users and Computers.
 
 07/04/2026:
-| Created department OUs for HR, IT, Finance, Sales, and Operations | Organized users by department | Confirmed department OUs appeared under Company > Users |
+Created department OUs for HR, IT, Finance, Sales, and Operations, and organized users by department. Confirmed department OUs appeared under Company > Users.
 
 07/04/2026:
-| Created department security groups | Used groups to control access to department resources | Ran `Get-ADGroupMember IT_Users` |
+Created department security groups and used groups to control access to department resources.
 
 07/05/2026:
-| Created users with PowerShell and CSV file | Simulated bulk user onboarding | Confirmed users appeared in Active Directory |
+Created users with PowerShell and CSV file and simulated bulk user onboarding .Confirmed users appeared in Active Directory.
 
 07/05/2026:
-| Added users to department groups | Gave users correct department access | Checked group membership in AD and with PowerShell |
+Added users to department groups and gave users correct department access. Checked group membership in AD and with PowerShell.
 
 07/07/2026:
-| Created department shared folders | Simulated company file shares | Confirmed shares were available on the network |
+Created department shared folders and simulated company file shares. Confirmed shares were available on the network.
 
 07/07/2026:
-| Applied NTFS permissions to shared folders | Restricted access by department | Tested access with domain users |
+Applied NTFS permissions to shared folders and restricted access by department. Tested access with domain users.
 
 07/09/2026:
-| Created mapped drive Group Policy | Automatically mapped department drives for users | Ran `gpresult /r` and `net use` |
+Created mapped drive Group Policy automatically mapped department drives for users.
 
 07/09/2026:
-| Configured domain password policy | Enforced stronger password requirements | Ran `net accounts` |
+Configured domain password policy and enforced stronger password requirements. 
 
 07/09/2026:
-| Configured account lockout policy | Simulated real help desk account lockout troubleshooting | Ran `net accounts` |
+Configured account lockout policy and simulated real help desk account lockout troubleshooting. 
 
 07/10/2026:
-| Tested end-to-end user onboarding | Verified a user could log in and access correct resources | Used `whoami`, `whoami /groups`, `gpresult /r`, and `net use` |
+Tested end-to-end user onboarding Verified a user could log in and access correct resources. 
 
 07/10/2026:
-| Created bulk offboarding script | Simulated disabling former employee accounts | Confirmed accounts were disabled and moved to Disabled Users OU |
+Created bulk offboarding script and Simulated disabling former employee accounts. Confirmed accounts were disabled and moved to Disabled Users OU. 
 
