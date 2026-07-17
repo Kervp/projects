@@ -2,7 +2,7 @@ Import-Module ActiveDirectory
 
 $DomainDN = (Get-ADDomain).DistinguishedName
 $DisabledOU = "OU=Disabled Users,OU=Company,$DomainDN"
-$CSVPath = "C:\ADLab\csv\offboard-users.csv"
+$CSVPath = "C:\ADLab\csv\offboardusers.csv"
 
 $TempPassword = ConvertTo-SecureString "DisabledUser123!" -AsPlainText -Force
 
