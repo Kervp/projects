@@ -35,15 +35,10 @@ The main goals of this lab were to:
 
 ---
 
-Department Security Groups
+# Department Security Groups
 
 Department-based security groups were created to manage access to shared resources.
 
-Department	Security Group
-HR	HR_Users
-IT	IT_Users
-Finance	Finance_Users
-Sales	Sales_Users
-Operations	Operations_Users
+
 
 These groups were used to control access to department folders and mapped drives.
