@@ -13,7 +13,7 @@ A new employee was onboarded into the IT department using the Active Directory l
 **Expected Mapped Drive:** I:
 
 ---
-1. Domain Login Verification
+# 1. Domain Login Verification
 
 The user successfully logged into the Windows 11 client using a domain account.
 
@@ -32,7 +32,7 @@ Evidence:
 
 ---
 
-3. Password Policy Applied
+# 2. Password Policy Applied
 
 The Password Policy is applied to this user
 
@@ -50,7 +50,7 @@ Evidence:
 
 ---
 
-2. Security Group Membership Verification
+# 3. Security Group Membership Verification
 
 The user was added to the correct department security group.
 
@@ -69,7 +69,7 @@ Evidence:
 ---
 
 
-3. Group Policy Verification
+# 4. Group Policy Verification
 
 Group Policy was applied to the user after logging into the domain-joined Windows 11 client.
 
@@ -86,7 +86,7 @@ Evidence:
 ![screenshot](../screenshots/policy.png)
 ---
 
-4. Mapped Drive Verification
+# 5. Mapped Drive Verification
 
 The correct department drive was automatically mapped through Group Policy.
 
@@ -103,7 +103,7 @@ Evidence:
 ![screenshot](../screenshots/drivemap.png)
 ---
 
-5. Authorized Share Access Test
+# 6. Authorized Share Access Test
 
 The user was able to access the IT department shared folder.
 
@@ -122,7 +122,7 @@ Evidence:
 
 ---
 
-6. Unauthorized Share Access Test
+# 7. Unauthorized Share Access Test
 
 The user attempted to access another department’s shared folder.
 
