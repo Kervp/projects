@@ -73,17 +73,25 @@ Account lockout policy:
 
 # Bulk Onboarding
 
-Bulk onboarding was completed using a CSV file and PowerShell script.
+Bulk onboarding was completed using a CSV file and a PowerShell master script.
 
 The onboarding workflow included:
 
-New user added to CSV
-PowerShell script creates AD account
-User is placed in department OU
-User is added to department security group
-Group Policy applies mapped drive
-User login and access are verified
+1. New user added to CSV
+2. run [secgroupass.ps1](documentation/secgroupadd.ps1) and [secgroupass.ps1](documentation/useradd.ps1) in one master script
 
-This simulates a realistic bulk onboarding process for new employees, interns, or contractors.
+CSV:
 
+![](screenshots/onboard.png)
 
+# Bulk Offboarding
+
+A bulk offboarding workflow was also created using PowerShell and CSV input.
+
+![](screenshots/offboard.png)
+
+# End-to-End User Validation
+
+A test user was onboarded and validated from start to finish.
+
+[documentation for end-to-end validation](documentation/ete_val.md)
