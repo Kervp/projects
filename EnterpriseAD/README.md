@@ -78,7 +78,7 @@ Bulk onboarding was completed using a CSV file and a PowerShell master script.
 The onboarding workflow included:
 
 1. New user added to CSV
-2. run [secgroupass.ps1](documentation/secgroupadd.ps1) and [secgroupass.ps1](documentation/useradd.ps1) in one master script
+2. run [secgroupass.ps1](pscommands/secgroupadd.ps1) and [secgroupass.ps1](pscommands/useradd.ps1) in one master script
 
 CSV:
 
