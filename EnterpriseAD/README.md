@@ -1,8 +1,6 @@
 # Enterprise Active Directory Lab
 
-This project is a hands-on Windows Server and Active Directory lab that simulates a small business IT environment. The lab includes user onboarding, bulk user creation, department security groups, shared folders, mapped drives, password policy, account lockout policy, offboarding, and troubleshooting documentation.
-
-The goal of this project is to demonstrate practical IT support and system administration skills used in help desk, desktop support, and entry-level system administrator roles.
+This project is a hands-on Windows Server and Active Directory lab that simulates a small business environment. The lab includes user onboarding, bulk user creation, department security groups, shared folders, mapped drives, password policy, account lockout policy, offboarding, and troubleshooting documentation.
 
 ---
 
@@ -39,6 +37,53 @@ The main goals of this lab were to:
 
 Department-based security groups were created to manage access to shared resources.
 
-
-
 These groups were used to control access to department folders and mapped drives.
+
+![](screenshots/sec_group.png)
+
+---
+
+# Shared Folders and Access Control
+
+Department shared folders were created on the domain controller.
+
+NTFS permissions were applied so users could only access the folders for their assigned department.
+
+![](screenshots/drive.png)
+
+The mapped drive policy used Group Policy Preferences and item-level targeting to assign the correct drive based on security group membership.
+
+---
+
+# Group Policy Configuration
+
+Group Policy was used to apply settings across the domain.
+
+Configured policies included:
+
+Domain password policy:
+
+![](screenshots/password.png)
+
+Account lockout policy:
+
+![](screenshots/lockout.png)
+
+---
+
+# Bulk Onboarding
+
+Bulk onboarding was completed using a CSV file and PowerShell script.
+
+The onboarding workflow included:
+
+New user added to CSV
+PowerShell script creates AD account
+User is placed in department OU
+User is added to department security group
+Group Policy applies mapped drive
+User login and access are verified
+
+This simulates a realistic bulk onboarding process for new employees, interns, or contractors.
+
+
