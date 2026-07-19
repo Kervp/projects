@@ -94,4 +94,4 @@ A bulk offboarding workflow was also created using PowerShell and CSV input.
 
 A test user was onboarded and validated from start to finish.
 
-[documentation for end-to-end validation](documentation/ete_val.md)
+[documentation for end-to-end validation](documenation/ete_val.md)
