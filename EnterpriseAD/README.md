@@ -86,14 +86,24 @@ CSV:
 
 ![](screenshots/onboard.png)
 
+---
+
 # Bulk Offboarding
 
 A bulk offboarding workflow was also created using PowerShell and CSV input.
 
 ![](screenshots/offboard.png)
 
+---
+
 # End-to-End User Validation
 
 A test user was onboarded and validated from start to finish.
 
 [documentation for end-to-end validation](documentation/ete_val.md)
+
+---
+
+# Change Log
+
+Created a [change log](documentation/change_log.md) to document major changes to the active directory
