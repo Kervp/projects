@@ -114,7 +114,7 @@ Expected Result:
 
 Verification Command:
   
-    ddir: \\DC01\IT
+    dir: \\DC01\IT
 
 
 Evidence:
