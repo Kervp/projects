@@ -139,6 +139,4 @@ Evidence:
 
 ![screenshot](../screenshots/denyaccess.png)
 
----
 
->>>>>>> 10763332266630c087a35181c152a5ceee81770f
