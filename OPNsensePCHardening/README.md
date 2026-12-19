@@ -65,9 +65,6 @@ Then I rebooted the firewall to clear the old routes. Internet worked after the 
 
 ![Console changing the LAN address](images/04-console-lan-ip-change.jpg)
 
-### CCNA note
-
-Cisco IOS will not let you put overlapping subnets on two interfaces. It gives an "overlaps with" error. OPNsense allows it and fails without a clear error, so you have to catch it yourself. The fix is to always use a LAN subnet that is different from the network upstream.
 
 ## Step 3: DNS blocklists
 
@@ -136,32 +133,6 @@ After: 10 of 10 blocked (100%)
 3. Do not trust browser based ad block test sites for this. An online ad block tester gave me a score of 74 with the blocklists on and also 74 with them off. The browser was changing the result, so the site was not measuring the firewall. Testing DNS directly with nslookup and a script gave clear before and after numbers.
 4. DNS blocking only works if DNS cannot go around the firewall. Block outside DNS and turn off browser Secure DNS.
 
-## Resume bullets
-
-- Deployed an OPNsense 26.7 firewall on Protectli hardware to segment and protect a Windows workstation from the ISP network.
-- Diagnosed a "No route to host" outage caused by overlapping 192.168.1.0/24 subnets on WAN and LAN, and fixed it by re-addressing the LAN to 192.168.10.0/24.
-- Set up Unbound DNS blocklists (Steven Black, Hagezi Pro, URLhaus), raising blocked ad and tracker domains from 0% to 100% in a 10 domain test.
-- Wrote firewall rules that force all LAN DNS through the firewall and block outside DNS servers, so the blocklists cannot be bypassed.
-- Wrote a PowerShell script to measure DNS blocking before and after, replacing an unreliable browser test with repeatable results.
-
 ## Future work
 
 - Lab VLANs on the LAN port (802.1Q trunk) with Hyper-V VMs, a Kali attacker VM and a Splunk SIEM.
-
-## Folder layout
-
-```
-opnsense-pc-hardening/
-  README.md
-  images/
-    01-protectli-vault-ports.jpg
-    02-opnsense-installer-menu.jpg
-    03-console-subnet-overlap.jpg
-    04-console-lan-ip-change.jpg
-    05-nslookup-before-blocklist.png
-    06-nslookup-after-blocklist.png
-    07-dns-test-before-0-percent.png
-    08-dns-test-after-100-percent.png
-  scripts/
-    dns-block-test.ps1
-```
